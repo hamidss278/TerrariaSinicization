@@ -1,0 +1,23 @@
+{
+  "source_pc_leaf_strings": 15423,
+  "matched_unique_paths_replaced": 15414,
+  "pc_paths_not_present_in_android_project": 9,
+  "android_leaf_paths_without_pc_translation": 6314,
+  "replacements_by_android_file": {
+    "Base.json": 1156,
+    "Game.json": 1816,
+    "Items.json": 8053,
+    "Legacy.json": 1138,
+    "NPCs.json": 710,
+    "Projectiles.json": 1017,
+    "Town.json": 1524
+  },
+  "font_files_preserved_as_reference_only": [
+    "Death_Text.xnb",
+    "Combat_Crit.xnb",
+    "Combat_Text.xnb",
+    "Item_Stack.xnb",
+    "Mouse_Text.xnb"
+  ],
+  "note": "PC XNB fonts were not converted or installed into the Android Unity font pipeline."
+}
