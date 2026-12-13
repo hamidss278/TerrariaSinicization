@@ -5,7 +5,7 @@
     "sourceFont": "./font.otf",
     "fontInfoDir": "./FontInfo",
     "extraChars": "",
-    "extraCharsFile": ""
+    "extraCharsFile": "./ExtraChars/persian.txt"
   },
   "fonts": {
     "Item_Stack": {
