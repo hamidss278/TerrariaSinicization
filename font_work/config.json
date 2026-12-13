@@ -2,7 +2,7 @@
   "global": {
     "bmfontExe": "./bmfont64.exe",
     "xnaFontRebuilder": "./XnaFontRebuilder/bin/Release/net8.0/XnaFontRebuilder.dll",
-    "sourceFont": "./font.otf",
+    "sourceFont": "./IRANSansDN_Fa_Num.ttf",
     "fontInfoDir": "./FontInfo",
     "extraChars": "",
     "extraCharsFile": "./ExtraChars/persian.txt"
