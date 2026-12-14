@@ -1,16 +1,16 @@
 {
- "Mobile": {
-  "EditControllerMappings": ":ﺮﻟﺮﺘﻨﮐ ﯼﺎﻫﻪﻤﮐﺩ ﻢﯿﻈﻨﺗ",
-  "ControllerDeviceTitle": ":ﺮﻟﺮﺘﻨﮐ",
-  "EditControllerProfile": ":ﺮﻟﺮﺘﻨﮐ ﺭﺍﺰﻓﺍﺖﺨﺳ",
-  "Controller": "ﺮﻟﺮﺘﻨﮐ",
-  "ControllerShowControlsBannerTitle": ":ﺮﻟﺮﺘﻨﮐ ﯼﺎﻤﻨﻫﺍﺭ ﺶﯾﺎﻤﻧ",
-  "ControllerDisconnected": "...ﻦﮐ ﻞﺻﻭ ﻩﺭﺎﺑﻭﺩ ﻭﺭ ﺮﻟﺮﺘﻨﮐ ،ﻪﻣﺍﺩﺍ ﯼﺍﺮﺑ"
- },
- "GameUI": {
-  "ControllerMappingsMenu": "ﺮﻟﺮﺘﻨﮐ ﺕﺎﻤﯿﻈﻨﺗ"
- },
- "Tutorial": {
-  "OpenSettings": ".ﯽﻨﮐ ﺽﻮﻋ ﻭﺭ ﺎﻫﻪﻤﮐﺩ ﻪﻤﻫ ﺩﺮﮑﻠﻤﻋ ،«ﺮﻟﺮﺘﻨﮐ ﯼﺎﻫﻪﻤﮐﺩ ﺮﯿﯿﻐﺗ» ﺶﺨﺑ ﻭ ﺮﻟﺮﺘﻨﮐ ﻪﻧﺎﺑﺯ ﺯﺍ ﯽﻧﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ .ﯼﺪﺑ ﺮﯿﯿﻐﺗ ﻪﺤﻔﺻ ﯼﻭﺭ ﻭﺭ ﺰﯿﭼﻪﻤﻫ ﺎﺒﯾﺮﻘﺗ ﻭ ﻥﺎﻣﺪﯿﭼ ،ﯼﺮﺑﺭﺎﮐ ﻂﺑﺍﺭ ﻪﻧﺎﺑﺯ ﺯﺍ ﯽﻧﻮﺗﯽﻣ ،ﻪﺘﺨﺳ ﺕﺍﺮﺑ ﯼﺭﻮﺘﻧﻮﻨﯾﺍ ﻥﺩﺮﮐ ﺍﺪﯿﭘ ﻪﮔﺍ .ﯽﻨﮐ ﻢﯿﻈﻨﺗ ﺕﺩﻮﺧ ﻪﻘﯿﻠﺳ ﻖﺒﻃ ﻭﺭ ﯼﺯﺎﺑ ﻥﻮﺷﺎﻫﺎﺑ ﯽﻧﻮﺗﯽﻣ ﻪﮐ ﻩﺭﺍﺩ ﻪﻨﯾﺰﮔ ﯽﻠﮐ ﺕﺎﻤﯿﻈﻨﺗ ﯼﻮﻨﻣ[cm:15]"
- }
+  "Mobile": {
+    "EditControllerMappings": ":ﺮﻟﺮﺘﻨﮐ ﯼﺎﻫﻪﻤﮐﺩ ﻢﯿﻈﻨﺗ",
+    "ControllerDeviceTitle": ":ﺮﻟﺮﺘﻨﮐ",
+    "EditControllerProfile": ":ﺮﻟﺮﺘﻨﮐ ﺭﺍﺰﻓﺍﺖﺨﺳ",
+    "Controller": "ﺮﻟﺮﺘﻨﮐ",
+    "ControllerShowControlsBannerTitle": ":ﺮﻟﺮﺘﻨﮐ ﯼﺎﻤﻨﻫﺍﺭ ﺶﯾﺎﻤﻧ",
+    "ControllerDisconnected": "...ﻦﮐ ﻞﺻﻭ ﻩﺭﺎﺑﻭﺩ ﻭﺭ ﺮﻟﺮﺘﻨﮐ ،ﻪﻣﺍﺩﺍ ﯼﺍﺮﺑ"
+  },
+  "GameUI": {
+    "ControllerMappingsMenu": "ﺮﻟﺮﺘﻨﮐ ﺕﺎﻤﯿﻈﻨﺗ"
+  },
+  "Tutorial": {
+    "OpenSettings": "ﻪﮐ ﻩﺭﺍﺩ ﻪﻨﯾﺰﮔ ﯽﻠﮐ ﺕﺎﻤﯿﻈﻨﺗ ﯼﻮﻨﻣ[cm:15]\nﺕﺩﻮﺧ ﻪﻘﯿﻠﺳ ﻖﺒﻃ ﻭﺭ ﯼﺯﺎﺑ ﻥﻮﺷﺎﻫﺎﺑ ﯽﻧﻮﺗﯽﻣ\nﺕﺍﺮﺑ ﯼﺭﻮﺘﻧﻮﻨﯾﺍ ﻥﺩﺮﮐ ﺍﺪﯿﭘ ﻪﮔﺍ .ﯽﻨﮐ ﻢﯿﻈﻨﺗ\n،ﯼﺮﺑﺭﺎﮐ ﻂﺑﺍﺭ ﻪﻧﺎﺑﺯ ﺯﺍ ﯽﻧﻮﺗﯽﻣ ،ﻪﺘﺨﺳ\nﺮﯿﯿﻐﺗ ﻪﺤﻔﺻ ﯼﻭﺭ ﻭﺭ ﺰﯿﭼﻪﻤﻫ ﺎﺒﯾﺮﻘﺗ ﻭ ﻥﺎﻣﺪﯿﭼ\nﺶﺨﺑ ﻭ ﺮﻟﺮﺘﻨﮐ ﻪﻧﺎﺑﺯ ﺯﺍ ﯽﻧﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ .ﯼﺪﺑ\nﻪﻤﻫ ﺩﺮﮑﻠﻤﻋ ،«ﺮﻟﺮﺘﻨﮐ ﯼﺎﻫﻪﻤﮐﺩ ﺮﯿﯿﻐﺗ»\n.ﯽﻨﮐ ﺽﻮﻋ ﻭﺭ ﺎﻫﻪﻤﮐﺩ"
+  }
 }
