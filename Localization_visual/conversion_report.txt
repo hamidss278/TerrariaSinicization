@@ -1,0 +1,6 @@
+Files processed: 11/11
+Changed strings: 4536
+Unchanged strings: 17202
+Strings left unchanged due to conversion errors: 0
+File/string errors: 0
+
